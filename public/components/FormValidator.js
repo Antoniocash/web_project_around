@@ -22,7 +22,7 @@ export class FormValidator {
             if (!input.checkValidity()) {
                 allValid = false;
             }
-            input.reportValidity();
+            input.checkValidity();
         });
         this.toggleButton(allValid);
         return allValid;

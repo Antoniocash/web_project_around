@@ -16,7 +16,7 @@ El Documento consta de un Perfil de usuario para una página de registros de Via
 
 ACTUALIZACION //// 11 - 05 - 2026
 
-Este proyecto ha sido retomado y re-factorizado como parte de un módulo más avanzado de Desarrollo Web Fullstack que busca integrar principios de la Programación Orientada a Objetos usando Typescript a un código realizado con Javascript vanilla.
+Este proyecto ha sido retomado y re-factorizado como parte de un seguimiento que busca integrar principios de la Programación Orientada a Objetos usando Typescript a un código realizado con Javascript vanilla.
 
 ---
 ENGLISH
@@ -36,4 +36,4 @@ The page features a user profile section for a travel log. The main content cons
 
 UPDATE ///// 11 - 05 - 2026
 
-This proyect has been refactored as a follow-up project in Fullstack Web Development looking to integrate principles of Object-Oriented Programming, using Typescript to re-work Javascript vanilla code.
+This proyect has been refactored as a follow-up project seeking to apply principles of Object-Oriented Programming, using Typescript to re-work Javascript vanilla code.
